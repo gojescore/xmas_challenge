@@ -100,7 +100,7 @@ export const nisseGaaden = [
     {
     id: "ng13",
     type: "NisseGåden",
-    title: "NG - Hvad er jeg (5)",
+    title: "NG26 - Hvad er jeg (5)",
     text: "Jeg er lille og gemmer mig blandt mange. Finder du mig, kan du vinde noget, men du må helst ikke afsløre mig for tidligt.",
     answer: "Mandlen",
     used: false
@@ -108,7 +108,7 @@ export const nisseGaaden = [
     {
     id: "ng14",
     type: "NisseGåden",
-    title: "NG - Hvad er jeg (5)",
+    title: "NG26 - Hvad er jeg (5)",
     text: "Jeg er rund, men triller ingen steder. Jeg bærer fire, som langsomt forsvinder, mens spændingen vokser.",
     answer: "Adventskrans",
     used: false
@@ -116,7 +116,7 @@ export const nisseGaaden = [
     {
     id: "ng15",
     type: "NisseGåden",
-    title: "NG - Hvad er jeg (5)",
+    title: "NG26 - Hvad er jeg (5)",
     text: "Jeg bliver flettet, men har intet hår. Jeg har ingen mave, men bliver alligevel fyldt med søde sager.",
     answer: "Julehjerte",
     used: false
@@ -124,7 +124,7 @@ export const nisseGaaden = [
     {
     id: "ng16",
     type: "NisseGåden",
-    title: "NG - Hvad er jeg (5)",
+    title: "NG26 - Hvad er jeg (5)",
     text: "Jeg bliver ofte rystet, men aldrig svimmel. Jeg gemmer på en lille verden, hvor det kan sne selv midt om sommeren.",
     answer: "Snekugle",
     used: false
@@ -161,6 +161,15 @@ export const nisseGaaden = [
     answer: "Det' jul, det' cool",
     used: false
   },
+            {
+    id: "ng21",
+    type: "NisseGåden",
+    title: "NC26 - Nisseudfordring3",
+    text: "Vælg 2 deltagere, en der er god til at køre og en der husker godt. Vinderen af udfordringen får point.",
+    answer: "Memory og ræs",
+    used: false
+  },
+
 ];
 
 
