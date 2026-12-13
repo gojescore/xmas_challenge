@@ -165,7 +165,7 @@ export const nisseGaaden = [
     id: "ng21",
     type: "NisseGåden",
     title: "NC26 - Nisseudfordring3",
-    text: "Vælg 2 deltagere, en der er god til at køre og en der husker godt. Vinderen af udfordringen får point.",
+    text: "Vælg 2 deltagere, en der er god til at køre og en der husker godt. Skriv deltagerne her og send dem til biblioteket",
     answer: "Memory og ræs",
     used: false
   },
