@@ -14,9 +14,9 @@ export const billedeQuizDeck = [
     id: "bq2",
     type: "BilledeQuiz",
     title: "Billedquiz 2",
-    text: "Hvad foregår der på billedet?",
-    imageUrl: "/assets/billeder/butter.png",
-    answer: "En snemand der står udenfor",
+    text: "Hvor mange Daim er der i beholderen?",
+    imageUrl: "public/assets/billeder/daim.jpg",
+    answer: "63",
     used: false
   }
   // tilføj flere som du vil…
