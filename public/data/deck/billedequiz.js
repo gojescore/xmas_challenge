@@ -15,7 +15,7 @@ export const billedeQuizDeck = [
     type: "BilledeQuiz",
     title: "BQ-Hvor mange Daim?",
     text: "Hvor mange Daim er der i beholderen?",
-    imageUrl: "public/assets/billeder/daim.jpg",
+    imageUrl: "/assets/billeder/daim.jpg",
     answer: "63",
     used: false
   }
