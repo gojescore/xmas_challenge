@@ -154,7 +154,7 @@ export const nisseGaaden = [
     used: false
   },
   {
-      id: "ng20",
+    id: "ng20",
     type: "NisseGåden",
     title: "NG26 - Emojisang (1)",
     text: "🎄😎🧊🎤",
@@ -165,8 +165,16 @@ export const nisseGaaden = [
     id: "ng21",
     type: "NisseGåden",
     title: "NC26 - Nisseudfordring3",
-    text: "Vælg 2 deltagere, en der er god til at køre og en der husker godt. Skriv deltagerne her og send dem til biblioteket",
-    answer: "Memory og ræs",
+    text: "Vælg 1 deltager, der husker godt, skriv navnet her og send personen til kontoret. Man kan se med på skærmen!",
+    answer: "Memory spil",
+    used: false
+  },
+              {
+    id: "ng22",
+    type: "NisseGåden",
+    title: "NC26 - Nisseudfordring4",
+    text: "Vælg 1 deltager, det kører godt for, skriv navnet her og send personen til kontoret. Man kan se med på skærmen!",
+    answer: "Turbo Ræs",
     used: false
   },
 
