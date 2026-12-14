@@ -4,7 +4,7 @@ export const billedeQuizDeck = [
   {
     id: "bq1",
     type: "BilledeQuiz",
-    title: "Find nissen",
+    title: "BQ-Find nissen",
     text: "Hvem finder først nissen, og bringer den til os?",
     imageUrl: "/assets/billeder/findNissen.jpg",
     answer: "Find Nissen",   // vises som facit på main-skærmen
@@ -13,7 +13,7 @@ export const billedeQuizDeck = [
   {
     id: "bq2",
     type: "BilledeQuiz",
-    title: "Hvor mange Daim?",
+    title: "BQ-Hvor mange Daim?",
     text: "Hvor mange Daim er der i beholderen?",
     imageUrl: "public/assets/billeder/daim.jpg",
     answer: "63",
